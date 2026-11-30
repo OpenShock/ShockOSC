@@ -55,6 +55,10 @@ E.g. `ShockOsc/_All_IShock`
 
 [ShockOsc Contributors](https://github.com/OpenShock/ShockOsc/graphs/contributors)
 
-## Support
+## Security
 
-You can support the openshock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
+Found a security vulnerability? **Please do not open a public issue.** Report it privately as described in the [OpenShock security policy](https://github.com/OpenShock/.github/blob/master/SECURITY.md).
+
+## Sponsor
+
+You can support the OpenShock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
